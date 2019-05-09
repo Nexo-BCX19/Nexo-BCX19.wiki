@@ -64,10 +64,12 @@
 
 
 * ### NEXO + PiCamera + Azure Cloud
+
+     #### Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
     
      ![NEXO Camera Azure Images](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Camera%20Azure%20Images.PNG?raw=true)
 
-     #### Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
+     
      <br/>    
      Python sample code for sending image to the Azure Cloud every 5 sec.
 
@@ -94,7 +96,7 @@
 * ### NEXO + Bosch XDK + Azure Cloud
     #### Send audio data or any other sensor data with NEXO + Bosch XDK
     <br/>
-    XDK sensors:
+    XDK sensors and interfaces:
 
     ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors%20and%20Interfaces.png?raw=true)
 
