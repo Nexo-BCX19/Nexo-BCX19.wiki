@@ -2,12 +2,12 @@
 
 ![NEXO BCX19 Toolkit](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20BCX19%20Toolkit.PNG?raw=true)
 
-
+<br/><br/>
 ## Tutorials:
 
 
 * ### NEXO Real Time Interface
-    Read and write commands using TCP/IP socket
+    #### Read and write commands using TCP/IP socket
     
     Python sample code to read actual and target torque value: 
     Fehlt
@@ -17,40 +17,48 @@
 
     Python sample code to read NEXO acceloremeter data: 
     Fehlt
-
+    <br/><br/><br/>
 
 
 
 * ### NEXO + Azure Cloud
     
-    Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud
+    #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud
     using Azure SDK.
 
     Python sample code for sending data to Azure Cloud:
-    
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
 
-    Raspberry Pi:
-    User: pi
+    Azure SDK for Python:  
+    https://github.com/Azure/azure-sdk-for-python  
+    
+    Raspberry Pi:  
+    User: pi  
     Password: raspberry
+    <br/><br/><br/>
 
 
 * ### NEXO + PiCamera + Azure Cloud
     
     
 
-     Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
+     #### Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
     
      Python sample code for sending image to the Azure Cloud every 5 sec.
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
 
+     Requirements:
 
+     * Azure SDK for Python:  
+       https://github.com/Azure/azure-sdk-for-python  
+    
+     <br/><br/><br/>
 
 
 * ### NEXO + Bosch XDK + Azure Cloud
-    Record audio or any other sensor data with NEXO + Bosch XDK
-    XDK sensors:`
+    #### Send audio data or any other sensor data with NEXO + Bosch XDK
+    XDK sensors:
 
     ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors%20and%20Interfaces.png?raw=true)
 
@@ -61,4 +69,4 @@
     C sample for recording and sending audio data with XDK:
     
     FEHLT
-
+    <br/><br/><br/>
