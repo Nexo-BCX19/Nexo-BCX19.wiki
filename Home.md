@@ -8,7 +8,7 @@
 
 * ### NEXO Real Time Interface
     #### Read and write commands using TCP/IP socket
-    
+    <br/>
     Python sample code to read actual and target torque value: 
     Fehlt
 
@@ -25,27 +25,28 @@
     
     #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud using Azure SDK.
 
-    Python sample code for sending data to Azure Cloud:
+    Python sample code for sending data to Azure Cloud:  
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
-
+<br/>
     Azure SDK for Python:  
     https://github.com/Azure/azure-sdk-for-python  
-    
+<br/>    
     `Requirements:`
 
-    * Azure SDK for Python:
+    * Azure SDK for Python:  
       https://github.com/Azure/azure-sdk-for-python
-
-    * Putty or VNC Viewer:
+<br/>
+    * Putty or VNC Viewer:  
       https://www.putty.org/
-
+<br/>
     * Raspberry Pi Login Info:  
       IP Address: fehlt  
       User: pi  
       Password: raspberry  
      
-    * Nexo FTP Client Setup:
-      
+    * Nexo FTP Client Setup:  
+      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20-%20FTP%20Client%20Setup%20Handbook.docx
+<br/>
  
     <br/><br/><br/>
 
@@ -55,19 +56,19 @@
     
 
      #### Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
-    
+<br/>    
      Python sample code for sending image to the Azure Cloud every 5 sec.
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
-
+<br/>
      `Requirements:`
 
      * Azure SDK for Python:  
        https://github.com/Azure/azure-sdk-for-python  
-
+<br/>
      * Putty or VNC Viewer:  
        https://www.putty.org/
-
+<br/>
      * Raspberry Pi Login Info:  
        IP Address: fehlt  
        User: pi  
@@ -77,6 +78,7 @@
 
 * ### NEXO + Bosch XDK + Azure Cloud
     #### Send audio data or any other sensor data with NEXO + Bosch XDK
+<br/>
     XDK sensors:
 
     ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors%20and%20Interfaces.png?raw=true)
@@ -84,7 +86,7 @@
     XDK userguide:
     
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK_Datasheet.pdf 
-
+<br/>
     C sample for recording and sending audio data with XDK:
     
     FEHLT
