@@ -46,14 +46,18 @@
       https://www.realvnc.com/de/connect/trial/
 
     * Raspberry Pi Login Info:  
-      IP Address: fehlt  
+      IP Address: 100.100.200.151... 100.100.200.161  
       User: pi  
       Password: raspberry  
      
     * Nexo FTP Client Setup:  
       https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20-%20FTP%20Client%20Setup%20Handbook.docx
 
- 
+    * NEXO 
+      IP Address: 100.100.200.162... 100.100.200.172  
+      Username: Bosch  
+      Password: Robert  
+
     <br/><br/><br/>
 
 
@@ -78,7 +82,7 @@
        https://www.realvnc.com/de/connect/trial/
 
      * Raspberry Pi Login Info:  
-       IP Address: fehlt  
+       IP Address: 100.100.200.151... 100.100.200.161  
        User: pi  
        Password: raspberry
      <br/><br/><br/>
