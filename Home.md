@@ -23,8 +23,7 @@
 
 * ### NEXO + Azure Cloud
     
-    #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud
-    using Azure SDK.
+    #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud using Azure SDK.
 
     Python sample code for sending data to Azure Cloud:
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
@@ -32,6 +31,18 @@
     Azure SDK for Python:  
     https://github.com/Azure/azure-sdk-for-python  
     
+    `Requirements:`
+
+    * Azure SDK for Python:
+      https://github.com/Azure/azure-sdk-for-python
+
+    * Putty or VNC Viewer:
+      https://www.putty.org/
+
+    * Raspberry Pi Login Info:  
+      IP Address: fehlt  
+      User: pi  
+      Password: raspberry 
  
     <br/><br/><br/>
 
@@ -46,7 +57,7 @@
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
 
-     Requirements:
+     `Requirements:`
 
      * Azure SDK for Python:  
        https://github.com/Azure/azure-sdk-for-python  
