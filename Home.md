@@ -1,6 +1,9 @@
 ## Welcome to the Nexo-BCX19 wiki!
-![NEXO](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO.jpg)
-Tutorials:
+
+![NEXO BCX19 Toolkit](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20BCX19%20Toolkit.PNG?raw=true)
+
+
+## Tutorials:
 
 
 * ### NEXO Real Time Interface
@@ -32,7 +35,7 @@ Tutorials:
     Record audio or any other sensor data with NEXO + Bosch XDK
     XDK sensors:
 
-    ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors.png?raw=true)
+    ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors%20and%20Interfaces.png?raw=true)
 
     XDK userguide:
     
