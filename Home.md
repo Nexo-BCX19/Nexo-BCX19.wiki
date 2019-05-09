@@ -8,7 +8,10 @@
 
 * ### NEXO Real Time Interface
     Read and write commands using TCP/IP socket
-
+    
+    Python sample code to read actual and target torque value: # Fehlt
+    Python sample to modify target torque value: # Fehlt
+    Python sample code to read NEXO acceloremeter data: # Fehlt
 
 
 * ### NEXO + Azure Cloud
