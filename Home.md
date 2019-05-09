@@ -1,19 +1,42 @@
 Welcome to the Nexo-BCX19 wiki!
 
 Tutorials:
+
+
 * ### NEXO Real Time Interface
     Read and write commands using TCP/IP socket
 
-* ### NEXO + Azure Cloud
 
-  
+
+* ### NEXO + Azure Cloud
+    
+    Send tightening data (e.g. torque, angle, quality status, timestamp etc) to the Azure Cloud
+    using Microsoft Azure SDK.
+
+    Python sample code for sending data to Azure Cloud:
+
+
+
 * ### NEXO + PiCamera + Azure Cloud
 
-    Send images from the Nexo PiCamera to the Azure Cloud
+    Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
+    
+    Python sample code for sending image to the Azure Cloud every 5 sec.
+
+
+
 
 * ### NEXO + Bosch XDK + Azure Cloud
     Record audio or any other sensor data with NEXO + Bosch XDK
-    Available sensors:
+    XDK sensors:
 
     ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors.png?raw=true)
+
+    XDK userguide:
+    
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK_Datasheet.pdf 
+
+    C sample for recording and sending audio data with XDK:
+    
+    # FEHLT
 
