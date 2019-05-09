@@ -42,7 +42,8 @@
       https://github.com/Azure/azure-sdk-for-python
    
     * Putty or VNC Viewer:  
-      https://www.putty.org/
+      https://www.putty.org/  
+      https://www.realvnc.com/de/connect/trial/
 
     * Raspberry Pi Login Info:  
       IP Address: fehlt  
@@ -73,7 +74,8 @@
        https://github.com/Azure/azure-sdk-for-python  
 
      * Putty or VNC Viewer:  
-       https://www.putty.org/
+       https://www.putty.org/  
+       https://www.realvnc.com/de/connect/trial/
 
      * Raspberry Pi Login Info:  
        IP Address: fehlt  
