@@ -30,7 +30,9 @@
     
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
 
-
+    Raspberry Pi:
+    User: pi
+    Password: raspberry
 
 
 * ### NEXO + PiCamera + Azure Cloud
