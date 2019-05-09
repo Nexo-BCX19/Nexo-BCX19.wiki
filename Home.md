@@ -24,7 +24,7 @@ Tutorials:
     
     Python sample code for sending image to the Azure Cloud every 5 sec.
     
-
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
     
 
 
