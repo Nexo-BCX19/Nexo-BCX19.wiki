@@ -7,35 +7,39 @@
 
 
 * ### NEXO Real Time Interface
-    `Read and write commands using TCP/IP socket`
+    Read and write commands using TCP/IP socket
     
-    `Python sample code to read actual and target torque value: # Fehlt`
+    Python sample code to read actual and target torque value: 
+    # Fehlt
 
-    `Python sample to modify target torque value: # Fehlt`
+    Python sample to modify target torque value: 
+    # Fehlt
 
-    `Python sample code to read NEXO acceloremeter data: # Fehlt`
+    Python sample code to read NEXO acceloremeter data: 
+    # Fehlt
 
 
 
 
 * ### NEXO + Azure Cloud
     
-   ` Send tightening data (e.g. torque, angle, quality status, timestamp etc) to the Azure Cloud`
-    `using Microsoft Azure SDK.`
+    Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud
+    using Azure SDK.
 
-    `Python sample code for sending data to Azure Cloud:`
-     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
+    Python sample code for sending data to Azure Cloud:
+    
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
 
 
 
 
 * ### NEXO + PiCamera + Azure Cloud
     
-    ![NEXO PiCamera](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20PiCamera.PNG?raw=true)
-
-   ` Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.`
     
-    `Python sample code for sending image to the Azure Cloud every 5 sec.`
+
+     Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
+    
+     Python sample code for sending image to the Azure Cloud every 5 sec.
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
 
@@ -43,16 +47,16 @@
 
 
 * ### NEXO + Bosch XDK + Azure Cloud
-   ` Record audio or any other sensor data with NEXO + Bosch XDK`
-    `XDK sensors:`
+    Record audio or any other sensor data with NEXO + Bosch XDK
+    XDK sensors:`
 
     ![Bosch XDK](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors%20and%20Interfaces.png?raw=true)
 
-    `XDK userguide:`
+    XDK userguide:
     
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK_Datasheet.pdf 
 
-    `C sample for recording and sending audio data with XDK:`
+    C sample for recording and sending audio data with XDK:
     
     # FEHLT
 
