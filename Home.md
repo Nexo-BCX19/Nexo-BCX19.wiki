@@ -22,15 +22,21 @@
 
 
 * ### NEXO + Azure Cloud
-    
     #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud using Azure SDK.
+   
+    ![Nexo Ecosystem](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Ecosystem.PNG?raw=true)
+   
+    ![NEXO Curves](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Curves%20Azure.PNG?raw=true)
+    Nexo Curves
+    
     <br/>
     Python sample code for sending data to Azure Cloud:  
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
     <br/>
     Azure SDK for Python:  
     https://github.com/Azure/azure-sdk-for-python  
-    <br/>    
+    <br/>
+    
     `Requirements:`
 
     * Azure SDK for Python:  
@@ -61,6 +67,7 @@
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
      <br/>
+
      `Requirements:`
 
      * Azure SDK for Python:  
