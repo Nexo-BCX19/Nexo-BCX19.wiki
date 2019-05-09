@@ -32,9 +32,7 @@
     Azure SDK for Python:  
     https://github.com/Azure/azure-sdk-for-python  
     
-    Raspberry Pi:  
-    User: pi  
-    Password: raspberry
+ 
     <br/><br/><br/>
 
 
@@ -52,7 +50,14 @@
 
      * Azure SDK for Python:  
        https://github.com/Azure/azure-sdk-for-python  
-    
+
+     * Putty or VNC Viewer:  
+       https://www.putty.org/
+
+     * Raspberry Pi Login Info:  
+       IP Address: fehlt  
+       User: pi  
+       Password: raspberry
      <br/><br/><br/>
 
 
