@@ -1,4 +1,4 @@
-Welcome to the Nexo-BCX19 wiki!
+## Welcome to the Nexo-BCX19 wiki!
 
 Tutorials:
 
