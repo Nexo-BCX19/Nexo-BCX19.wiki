@@ -24,8 +24,7 @@
     `using Microsoft Azure SDK.`
 
     `Python sample code for sending data to Azure Cloud:`
-
-    `https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py`
+     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
 
 
 
