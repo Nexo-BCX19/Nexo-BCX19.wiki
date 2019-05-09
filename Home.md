@@ -27,7 +27,8 @@
     ![Nexo Ecosystem](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Ecosystem.PNG?raw=true)
    
     ![NEXO Curves](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Curves%20Azure.PNG?raw=true)
-    Nexo Curves
+    
+    (OK and NOK Nexo Tightening Curves)
     
     <br/>
     Python sample code for sending data to Azure Cloud:  
