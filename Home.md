@@ -25,11 +25,12 @@
     #### Send tightening data (e.g. torque, angle, quality status, timestamp etc) to Azure Cloud using Azure SDK.
    
     ![Nexo Ecosystem](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Ecosystem.PNG?raw=true)
-   
+
+    OK/NOK Nexo Tightening Curves
+
     ![NEXO Curves](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Curves%20Azure.PNG?raw=true)
     
-                              _  (OK and NOK Nexo Tightening Curves)_
-    
+
     <br/>
     Python sample code for sending data to Azure Cloud:  
     https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py 
@@ -57,7 +58,7 @@
 
 * ### NEXO + PiCamera + Azure Cloud
     
-    
+     ![NEXO Camera Azure Images](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Camera%20Azure%20Images.PNG?raw=true)
 
      #### Send images from the Nexo PiCamera to the Azure Cloud using Microsoft Azure SDK.
      <br/>    
