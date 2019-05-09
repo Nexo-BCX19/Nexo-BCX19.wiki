@@ -46,7 +46,8 @@
       https://www.realvnc.com/de/connect/trial/
 
     * Raspberry Pi Login Info:  
-      IP Address: 100.100.200.151... 100.100.200.161  
+      IP Address: 100.100.200.151... 100.100.200.161
+      Subnetmask: 255.255.0.0  
       User: pi  
       Password: raspberry  
      
@@ -54,7 +55,8 @@
       https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20-%20FTP%20Client%20Setup%20Handbook.docx
 
     * NEXO 
-      IP Address: 100.100.200.162... 100.100.200.172  
+      IP Address: 100.100.200.162... 100.100.200.172 
+      Subnetmask: 255.255.0.0
       Username: Bosch  
       Password: Robert  
 
@@ -82,7 +84,8 @@
        https://www.realvnc.com/de/connect/trial/
 
      * Raspberry Pi Login Info:  
-       IP Address: 100.100.200.151... 100.100.200.161  
+       IP Address: 100.100.200.151... 100.100.200.161
+       Subnetmask: 255.255.0.0 
        User: pi  
        Password: raspberry
      <br/><br/><br/>
