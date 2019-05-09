@@ -42,7 +42,10 @@
     * Raspberry Pi Login Info:  
       IP Address: fehlt  
       User: pi  
-      Password: raspberry 
+      Password: raspberry  
+     
+    * Nexo FTP Client Setup:
+      
  
     <br/><br/><br/>
 
