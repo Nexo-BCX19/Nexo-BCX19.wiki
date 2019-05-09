@@ -12,4 +12,5 @@ Tutorials:
 
 * ### NEXO + Bosch XDK + Azure Cloud
     Record audio with NEXO using a Bosch XDK
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/XDK%20Sensors.png?raw=true
 
