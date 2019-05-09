@@ -28,14 +28,11 @@
    
     ![NEXO Curves](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NEXO%20Curves%20Azure.PNG?raw=true)
     
-    (OK and NOK Nexo Tightening Curves)
+                              _  (OK and NOK Nexo Tightening Curves)_
     
     <br/>
     Python sample code for sending data to Azure Cloud:  
-    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py
-    <br/>
-    Azure SDK for Python:  
-    https://github.com/Azure/azure-sdk-for-python  
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/ftp-2-azure-nexo.py 
     <br/>
     
     `Requirements:`
