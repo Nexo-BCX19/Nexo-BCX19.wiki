@@ -10,8 +10,9 @@
     #### Read and write commands using TCP/IP socket
      
      Handbook link : https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/Nexo%20TCP%20Socket%20JSON%20Interface.pdf
-    
      
+     NEXO RPC ("Remote Procedure Call") QT Example program to test the TCP/IP socket interface from nexo: https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/NexoRPC.zip
+
     <br/><br/><br/>
 
 
