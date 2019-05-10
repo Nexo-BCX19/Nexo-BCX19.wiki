@@ -5,7 +5,11 @@
 <br/><br/>
 ## Tutorials:
 
-
+* ### NEXO 
+    Oficial Handbook for customers: https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/3608870A47_AE_EN_NEXO-V1300.pdf
+    
+    Open Protocol (Standard Tightening Protocol) java test program: https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/OpenProtocol%20Test%20Server.zip
+  <br/><br/><br/>
 * ### NEXO Real Time Interface
     #### Read and write commands using TCP/IP socket
      
