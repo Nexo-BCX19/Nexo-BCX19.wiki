@@ -75,7 +75,11 @@
 
      https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/image-2-cloud-nexo-sample-image-each-5-secs.py
      <br/>
-
+     
+     Or execute from Raspberry Pi using Putty or VNC Viewer:
+     
+     `python /home/pi/Schreibtisch/azure-nexo-client/image-2-cloud-nexo-sample-image-each-5-secs.py`
+     
      `Requirements:`
 
      * Azure SDK for Python:  
