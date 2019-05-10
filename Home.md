@@ -9,14 +9,8 @@
 * ### NEXO Real Time Interface
     #### Read and write commands using TCP/IP socket
     <br/>
-    Python sample code to read actual and target torque value: 
-    Fehlt
+    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/Nexo%20TCP%20Socket%20JSON%20Interface.pdf
 
-    Python sample to modify target torque value: 
-    Fehlt
-
-    Python sample code to read NEXO acceloremeter data: 
-    Fehlt
     <br/><br/><br/>
 
 
