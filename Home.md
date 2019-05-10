@@ -8,9 +8,10 @@
 
 * ### NEXO Real Time Interface
     #### Read and write commands using TCP/IP socket
-    <br/>
-    https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/Nexo%20TCP%20Socket%20JSON%20Interface.pdf
-
+     [xxxxxx](https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/Nexo%20TCP%20Socket%20JSON%20Interface.pdf)
+     Handbook link : https://github.com/Nexo-BCX19/Nexo-BCX19/blob/master/Nexo%20TCP%20Socket%20JSON%20Interface.pdf
+    
+     
     <br/><br/><br/>
 
 
